@@ -1,0 +1,95 @@
+{
+  "clauses": [
+    {
+      "excerpt": "binary one",
+      "id": "binary",
+      "lean_fragment": "unique37196 2 23 3 (2 ^ 12)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "ternary one",
+      "id": "ternary",
+      "lean_fragment": "unique37196 3 11 2 (3 ^ 6)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unique Golay codes",
+      "id": "unique",
+      "lean_fragment": "∀ D : Code37196 q n, perfect37196 t D → same37196 C D",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unique",
+      "id": "isometry",
+      "lean_fragment": "hammingDist (f x) (f y) = hammingDist x y",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-78d2e4e232d451a72984f0ded7c7886637940c8c",
+  "reading": {
+    "en": {
+      "contribution": "The uniqueness result makes the exception in the main question precise.",
+      "credit": "The Garden names both codes. We use the standard binary radius three. Delsarte and Goethals prove uniqueness for unrestricted codes.",
+      "motivation": "A uniqueness theorem permits the main question to use parameters alone to identify the exception.",
+      "statement": "Binary length $23$ at radius $3$ and ternary length $11$ at radius $2$ each admit a unique perfect code up to Hamming isometry, with respective sizes $2^{12}$ and $3^6$.",
+      "title": "Existence and uniqueness of the two perfect Golay codes"
+    },
+    "zh": {
+      "contribution": "唯一性结论使主问排除的例外可以用参数表述。",
+      "credit": "题库列出两种码。二元码按标准半径三处理。Delsarte 和 Goethals 的唯一性证明不要求线性。",
+      "motivation": "唯一性定理保证主问可以仅凭参数识别例外。",
+      "statement": "二元长 $23$ 半径 $3$ 与三元长 $11$ 半径 $2$ 各有一个在汉明等距意义下唯一的完美码，大小分别为 $2^{12}$ 和 $3^6$。",
+      "title": "两种完美 Golay 码的存在性和唯一性"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110758-B9E0-UniquenessOfBothPerfectGolayCodes",
+  "review_scope": {
+    "boundary_cases": "The radii refer to the perfect unextended codes.",
+    "correspondence": {
+      "conclusion": "The uniqueness result makes the exception in the main question precise.",
+      "correspondence": "The isometry is a distance-preserving permutation of the full word space carrying one code onto the other. Partitioning forces the sizes, since the ball volumes are 2048 and 243 respectively. These are the unextended codes. The printed binary error count is examined separately.",
+      "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+      "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+      "reviewer": "site-review-tWlOQILvnBu3TUc41hNNOhIaYPRhv_90vazMIjKV8WQ",
+      "scope": "The isometry is a distance-preserving permutation of the full word space carrying one code onto the other. Partitioning forces the sizes, since the ball volumes are 2048 and 243 respectively. These are the unextended codes. The printed binary error count is examined separately.",
+      "source_statement": "Binary length $23$ at radius $3$ and ternary length $11$ at radius $2$ each admit a unique perfect code up to Hamming isometry, with respective sizes $2^{12}$ and $3^6$."
+    },
+    "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+    "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+    "nonvacuity": "The ball volumes divide the word counts with quotients 4096 and 729.",
+    "preparer": "site-publication-78d2e4e232d451a72984f0ded7c7886637940c8c",
+    "reviewer": "site-review-tWlOQILvnBu3TUc41hNNOhIaYPRhv_90vazMIjKV8WQ",
+    "source_sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45",
+    "target_digest": "afdc292dff4ae64fe5738c4e3e0ead5954fbe2ee91081c36fff3c696710e835e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Marcel J. E. Golay",
+      "Philippe Delsarte",
+      "Jean-Marie Goethals"
+    ],
+    "locator": "Open Problem Garden, node 37196, Discussion, two unique Golay codes",
+    "path": "README.md",
+    "prior_credit": "The Garden names both codes. We use the standard binary radius three. Delsarte and Goethals prove uniqueness for unrestricted codes.",
+    "revision": "78d2e4e232d451a72984f0ded7c7886637940c8c",
+    "sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45"
+  },
+  "source_digest": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45",
+  "sources": {
+    "README.md": {
+      "sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.InformationTheory.Hamming\n\nabbrev Word37196 (q n : ℕ) := Fin n → Fin q\nabbrev Code37196 (q n : ℕ) := Finset (Word37196 q n)\n\ndef perfect37196 {q n : ℕ} (t : ℕ) (C : Code37196 q n) : Prop :=\n  ∀ y, ∃! c, c ∈ C ∧ hammingDist y c ≤ t\n\ndef nontrivial37196 {q n : ℕ} (C : Code37196 q n) : Prop :=\n  2 < C.card ∧ C.card < q ^ n\n\ndef same37196 {q n : ℕ} (A B : Code37196 q n) : Prop :=\n  ∃ f : Word37196 q n ≃ Word37196 q n,\n    (∀ x y, hammingDist (f x) (f y) = hammingDist x y) ∧\n    ∀ x, x ∈ A ↔ f x ∈ B\n\ndef unique37196 (q n t m : ℕ) : Prop :=\n  ∃ C : Code37196 q n, C.card = m ∧ perfect37196 t C ∧\n    ∀ D : Code37196 q n, perfect37196 t D → same37196 C D\n\ndef wishpool_target_prop : Prop :=\n  unique37196 2 23 3 (2 ^ 12) ∧ unique37196 3 11 2 (3 ^ 6)",
+    "state": "preparing",
+    "target_digest": "afdc292dff4ae64fe5738c4e3e0ead5954fbe2ee91081c36fff3c696710e835e"
+  },
+  "target_id": "proposition"
+}
