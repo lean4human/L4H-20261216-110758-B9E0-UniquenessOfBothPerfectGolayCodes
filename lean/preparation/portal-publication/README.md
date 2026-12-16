@@ -1,0 +1,21 @@
+# Lean4Human publication
+
+**Status: preparing**
+
+The portal freezes the statement below and registers the exact [Lean target](../../targets/proposition/Target.lean). The [Mathesis worksheet](../../PROPOSITION.md) describes source review and admission.
+
+## Title
+
+    Existence and uniqueness of the two perfect Golay codes
+
+## Original statement
+
+    Binary length $23$ at radius $3$ and ternary length $11$ at radius $2$ each admit a unique perfect code up to Hamming isometry, with respective sizes $2^{12}$ and $3^6$.
+
+## Source or original work
+
+    The Garden names both codes. We use the standard binary radius three. Delsarte and Goethals prove uniqueness for unrestricted codes.
+
+## Definitions and assumptions
+
+    Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.
