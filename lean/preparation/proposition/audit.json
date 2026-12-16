@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The radius three is the standard one for this code.",
+      "clause": "binary",
+      "conclusion": "A perfect code of that size exists and is unique.",
+      "definitions": "Binary length twenty-three at radius three with four thousand ninety-six words.",
+      "dependencies": "Uses binomial counts and the perfection predicate.",
+      "hypotheses": "The parameters are fixed by the conjunct itself.",
+      "nonvacuity": "The ball volume two thousand forty-eight divides the word count.",
+      "quantifiers": "A conjunct for the binary parameters.",
+      "scope_and_credit": "The printed sentence names the binary Golay code.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The radius two matches the printed error count here.",
+      "clause": "ternary",
+      "conclusion": "A perfect code of that size exists and is unique.",
+      "definitions": "Ternary length eleven at radius two with seven hundred twenty-nine words.",
+      "dependencies": "Uses binomial counts and the perfection predicate.",
+      "hypotheses": "The parameters are fixed by the conjunct itself.",
+      "nonvacuity": "The ball volume two hundred forty-three divides the word count.",
+      "quantifiers": "A conjunct for the ternary parameters.",
+      "scope_and_credit": "The printed sentence names the ternary Golay code.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Trivial codes cannot occur at these parameters.",
+      "clause": "unique",
+      "conclusion": "Every such code is equivalent to the witness.",
+      "definitions": "Uniqueness up to the equivalence defined in the same file.",
+      "dependencies": "Uses finite sets of words and the equivalence relation.",
+      "hypotheses": "No linearity is assumed of the compared code.",
+      "nonvacuity": "At least the witness itself satisfies the predicate.",
+      "quantifiers": "Universal over all perfect codes at those parameters.",
+      "scope_and_credit": "The printed sentence calls the two codes unique.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A translate of a code is equivalent to it.",
+      "clause": "isometry",
+      "conclusion": "This is the equivalence in which uniqueness is asserted.",
+      "definitions": "A bijection preserving the Hamming distance of every pair.",
+      "dependencies": "Uses equivalences of types and the Hamming distance.",
+      "hypotheses": "The permutation carries one code onto the other.",
+      "nonvacuity": "The identity permutation preserves distances.",
+      "quantifiers": "Existential over permutations of the word space.",
+      "scope_and_credit": "Uniqueness in the literature is up to this equivalence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cd6692e6ff2dcb9f6323a660f8c6a2354655ba52bfe489c52899d7b719e230a0",
+  "repository": "lean4human/L4H-20261216-110758-B9E0-UniquenessOfBothPerfectGolayCodes",
+  "reviewer_operation": "site-review-tWlOQILvnBu3TUc41hNNOhIaYPRhv_90vazMIjKV8WQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence says there are two unique Golay codes, the binary one and the ternary one. The target states, for binary length twenty-three at radius three and for ternary length eleven at radius two, the existence of a perfect code of the stated size and the uniqueness of every perfect code at those parameters up to a distance-preserving permutation of the word space, which is the printed assertion of uniqueness made precise.",
+  "source_digest": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45",
+  "target_id": "proposition"
+}

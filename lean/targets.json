@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "afdc292dff4ae64fe5738c4e3e0ead5954fbe2ee91081c36fff3c696710e835e",
-      "source": {
-        "revision": "78d2e4e232d451a72984f0ded7c7886637940c8c",
-        "path": "README.md",
-        "sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45",
-        "authors": [
-          "Marcel J. E. Golay",
-          "Philippe Delsarte",
-          "Jean-Marie Goethals"
-        ],
-        "locator": "Open Problem Garden, node 37196, Discussion, two unique Golay codes",
-        "prior_credit": "The Garden names both codes. We use the standard binary radius three. Delsarte and Goethals prove uniqueness for unrestricted codes."
-      },
       "reading": {
         "en": {
           "statement": "Binary length $23$ at radius $3$ and ternary length $11$ at radius $2$ each admit a unique perfect code up to Hamming isometry, with respective sizes $2^{12}$ and $3^6$.",
@@ -37,7 +23,45 @@
           "title": "两种完美 Golay 码的存在性和唯一性",
           "value": "唯一性结论使主问排除的例外可以用参数表述。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The radii refer to the perfect unextended codes.",
+        "correspondence": {
+          "conclusion": "The uniqueness result makes the exception in the main question precise.",
+          "correspondence": "The isometry is a distance-preserving permutation of the full word space carrying one code onto the other. Partitioning forces the sizes, since the ball volumes are 2048 and 243 respectively. These are the unextended codes. The printed binary error count is examined separately.",
+          "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+          "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+          "reviewer": "site-review-tWlOQILvnBu3TUc41hNNOhIaYPRhv_90vazMIjKV8WQ",
+          "scope": "The isometry is a distance-preserving permutation of the full word space carrying one code onto the other. Partitioning forces the sizes, since the ball volumes are 2048 and 243 respectively. These are the unextended codes. The printed binary error count is examined separately.",
+          "source_statement": "Binary length $23$ at radius $3$ and ternary length $11$ at radius $2$ each admit a unique perfect code up to Hamming isometry, with respective sizes $2^{12}$ and $3^6$."
+        },
+        "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+        "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+        "evidence": {
+          "audit_sha256": "413a4643b192002f3a4dc20d0bb012ff1b89eb8e55c7a8f80c199c0f05a3a243",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cd6692e6ff2dcb9f6323a660f8c6a2354655ba52bfe489c52899d7b719e230a0"
+        },
+        "nonvacuity": "The ball volumes divide the word counts with quotients 4096 and 729.",
+        "preparer": "site-publication-78d2e4e232d451a72984f0ded7c7886637940c8c",
+        "reviewer": "site-review-tWlOQILvnBu3TUc41hNNOhIaYPRhv_90vazMIjKV8WQ",
+        "source_sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45",
+        "target_digest": "afdc292dff4ae64fe5738c4e3e0ead5954fbe2ee91081c36fff3c696710e835e"
+      },
+      "source": {
+        "authors": [
+          "Marcel J. E. Golay",
+          "Philippe Delsarte",
+          "Jean-Marie Goethals"
+        ],
+        "locator": "Open Problem Garden, node 37196, Discussion, two unique Golay codes",
+        "path": "README.md",
+        "prior_credit": "The Garden names both codes. We use the standard binary radius three. Delsarte and Goethals prove uniqueness for unrestricted codes.",
+        "revision": "78d2e4e232d451a72984f0ded7c7886637940c8c",
+        "sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45"
+      },
+      "state": "ready",
+      "target_digest": "afdc292dff4ae64fe5738c4e3e0ead5954fbe2ee91081c36fff3c696710e835e"
     }
   }
 }
