@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110758-B9E0-UniquenessOfBothPerfectGolayCodes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "afdc292dff4ae64fe5738c4e3e0ead5954fbe2ee91081c36fff3c696710e835e",
+      "source": {
+        "revision": "78d2e4e232d451a72984f0ded7c7886637940c8c",
+        "path": "README.md",
+        "sha256": "2994f118f6b0d080f4cc213d973b7ec5c1285770fc7f43b442d47b319326dc45",
+        "authors": [
+          "Marcel J. E. Golay",
+          "Philippe Delsarte",
+          "Jean-Marie Goethals"
+        ],
+        "locator": "Open Problem Garden, node 37196, Discussion, two unique Golay codes",
+        "prior_credit": "The Garden names both codes. We use the standard binary radius three. Delsarte and Goethals prove uniqueness for unrestricted codes."
+      },
+      "reading": {
+        "en": {
+          "statement": "Binary length $23$ at radius $3$ and ternary length $11$ at radius $2$ each admit a unique perfect code up to Hamming isometry, with respective sizes $2^{12}$ and $3^6$.",
+          "title": "Existence and uniqueness of the two perfect Golay codes",
+          "value": "The uniqueness result makes the exception in the main question precise."
+        },
+        "zh": {
+          "statement": "二元长 $23$ 半径 $3$ 与三元长 $11$ 半径 $2$ 各有一个在汉明等距意义下唯一的完美码，大小分别为 $2^{12}$ 和 $3^6$。",
+          "title": "两种完美 Golay 码的存在性和唯一性",
+          "value": "唯一性结论使主问排除的例外可以用参数表述。"
+        }
+      }
+    }
+  }
 }
